@@ -2,7 +2,7 @@
 
 This guide provides steps for configuring your mobile app to identify and display push notifications from Responsys if your app intercepts and handles the push notifications.
 
-To complete the steps, you will need to add `firebase_messaging` dependency, if not done already.
+To complete the steps, you will need to add `firebase_core` and `firebase_messaging` dependencies, if not done already.
 
 ```groovy
 flutter pub add firebase_core
