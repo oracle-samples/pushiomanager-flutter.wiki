@@ -5,12 +5,15 @@ This guide provides steps for configuring your mobile app to identify and displa
 To complete the steps, you will need to add `firebase_messaging` dependency, if not done already.
 
 ```groovy
+flutter pub add firebase_core
+
 flutter pub add firebase_messaging
 ```
 
 and import the related class in your project file,
 
 ```dart
+import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 ```
 
