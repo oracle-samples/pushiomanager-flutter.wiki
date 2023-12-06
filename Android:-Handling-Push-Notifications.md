@@ -67,7 +67,7 @@ void initFirebaseMessaging() async {
 
           } else {
 
-            // Push message not from Responsys
+            // Push message not from Responsys, handle it appropriately
             print("Push message not from Responsys");
 
           }
@@ -77,6 +77,7 @@ void initFirebaseMessaging() async {
       }else{
 
         // message.data is empty, not a Responsys Push message
+        // handle it appropriately
         print("message.data is empty");
 
       }
