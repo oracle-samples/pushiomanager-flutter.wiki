@@ -1,5 +1,3 @@
-# UBI Analytics Integration
-
 With version 7.2.3 of the Responsys Flutter plugin, you can record how people use your Android and iOS apps, from opening a screen to completing a purchase. Attach product IDs, quantities, playback positions, or your own string properties to give each event context. You can also control whether events include the registered Responsys user ID, inspect the event queue, and pause or resume transmission.
 
 ## Setup
@@ -1181,7 +1179,7 @@ await ORAInfinityDataContainer().loadFromConfigFile();
 static Future<void> setLogLevel(LogLevel level);
 ```
 
-Sets the Infinity log threshold (Android accepts `NONE`, `ERROR`, `WARN`, and `VERBOSE`, and iOS also accepts `INFO` and `DEBUG`).
+Set the Infinity log threshold to `NONE`, `ERROR`, `WARN`, or `VERBOSE` on either platform, or to `INFO` or `DEBUG` on iOS.
 
 ```dart
 await ORALogger.setLogLevel(LogLevel.WARN);
